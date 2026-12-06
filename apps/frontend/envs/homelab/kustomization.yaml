@@ -14,4 +14,4 @@ patches:
       name: ecommerce-fe
 images:
   - name: kristijan92/ecommerce-shop-fe
-    newTag: c8fdd61
+    newTag: d7a5572
